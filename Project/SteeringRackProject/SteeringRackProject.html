@@ -1,109 +1,70 @@
 <!DOCTYPE html>
-<html lang="fr-CA"> <!--Cette ligne indique Le type de document la langue et la region-->
+<html lang="fr-CA">
 <head>
-  <title>Wood Gas Stove</title>
-  <link rel="stylesheet" href="../../index.css">
-  <link rel="stylesheet" href="../../project_galerie.css"> <!-- Lien vers le fichier CSS pour la galerie de projets -->
-  <link rel="stylesheet" href="../../project.css"> <!-- Lien vers le fichier CSS pour la galerie d'images de projet -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Système de direction | Xavier Morneau</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../data/projets.js" defer></script>
+  <script src="../../assets/js/site.js" defer></script>
 </head>
 
-<body>
+<body data-page="projet" data-projet="direction-fsae-2025">
+<main class="conteneur">
 
-<div id="nav-container"></div> <script src="../../load-nav_project.js"></script>
+  <!-- Titre, résumé, cartouche et image : générés à partir de data/projets.js -->
+  <div data-entete-projet></div>
 
-<h1>Système de direction : Formule FSAE 2025</h1>
+  <section class="section">
+    <h2>Le projet</h2>
+    <p>
+      Ce projet a été réalisé dans le cadre de ma participation à l'équipe de Formule SAE de l'Université de Sherbrooke.
+      L'objectif était de concevoir et de fabriquer un système de direction léger, rigide et sans jeu pour une voiture de course.
+    </p>
+    <p>
+      Le système utilise une crémaillère et un pignon pour convertir la rotation du volant en mouvement linéaire,
+      qui actionne les porte-moyeux (<i>uprights</i>) des roues avant par l'intermédiaire des biellettes (<i>tie rods</i>).
+    </p>
+    <p>
+      Après plusieurs itérations, j'en suis arrivé à ce concept, qui réduit la masse totale du système de <strong>43 %</strong>
+      par rapport au modèle précédent, tout en améliorant la rigidité et en éliminant le jeu dans la direction.
+      Ces gains ont amélioré la maniabilité et la performance globale de la voiture sur la piste.
+    </p>
+  </section>
 
-
-
-<p>
-    Ce projet de système de direction a été réalisé dans le cadre de ma participation à l'équipe de formule SAE de l'Université de Sherbrooke. L'objectif principal était de concevoir et fabriquer un système de direction léger, rigide et sans jeu pour une voiture de course.
-    <br>
-    Le système de direction que j'ai conçu utilise une crémaillère et un pignon pour convertir le mouvement rotatif du volant en mouvement linéaire qui actionne les upright des roues avant au moyen de tierod.
-    <br>
-    Après de multiple itérations j'en suis arrivé à ce concept qui réduit la masse totale du système de 43 % par rapport au modèle précédent
-     et ce tout en améliorant la rigidité et en éliminant le jeu dans la direction. Ceci a donc permis d'améliorer la maniabilité et la performance globale de la voiture sur la piste.
-
-</p>
-
-
-<hr style="clear: both;">
-<h2> Quelques mises en plan :</h2>
-
-
-<div class = "project-image-gallery">
-
-    <div class="project_image-container">
-      <a href="Images/SteeringRack_explosion.png">
-        <img src="Images/SteeringRack_explosion.png"
-        alt="Moule d'injection de plastique Lego">
-      </a>
+  <section class="section">
+    <h2>Mises en plan</h2>
+    <div class="galerie galerie--plans galerie--large">
+      <figure>
+        <img src="Images/SteeringRack_explosion.png" alt="Vue éclatée du système de direction" loading="lazy">
+        <figcaption>Vue éclatée de l'assemblage</figcaption>
+      </figure>
+      <figure>
+        <img src="Images/PlanMainBody.png" alt="Mise en plan du corps principal" loading="lazy">
+        <figcaption>Corps principal</figcaption>
+      </figure>
+      <figure>
+        <img src="Images/PlanBearingCap.png" alt="Mise en plan du capuchon de roulement" loading="lazy">
+        <figcaption>Capuchon de roulement</figcaption>
+      </figure>
+      <figure>
+        <img src="Images/Plan_tube.png" alt="Mise en plan du tube" loading="lazy">
+        <figcaption>Tube</figcaption>
+      </figure>
     </div>
-    <div class="project_image-container">
-      <a href="Images/PlanMainBody.png">
-        <img src="Images/PlanMainBody.png"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
-    <div class="project_image-container">
-      <a href="Images/PlanBearingCap.png">
-        <img src="Images/PlanBearingCap.png"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
-    <div class="project_image-container">
-      <a href="Images/Plan_tube.png">
-        <img src="Images/Plan_tube.png"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
+  </section>
 
-</div>
-
- <hr style="clear: both;">
-<h2> Résultats du projet</h2>
-<div class = "project-image-gallery">
-
-    <div class="project_image-container">
-      <a href="Images/SteeringRack1.jpg">
-        <img src="Images/SteeringRack1.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
+  <section class="section">
+    <h2>Résultats</h2>
+    <div class="galerie">
+      <img src="web/SteeringRack2.jpg" alt="Boîtier de direction usiné tenu en main, vue de dessus" loading="lazy">
+      <img src="web/SteeringRack3.jpg" alt="Crémaillère visible à travers l'ouverture du tube" loading="lazy">
+      <img src="web/tube_scale.jpg" alt="Tubes de la crémaillère posés sur une balance" loading="lazy">
+      <img src="web/SteeringRack4.jpg" alt="Système de direction complet posé sur une balance" loading="lazy">
+      <img src="web/SteeringRack5.jpg" alt="Système de direction complet sur la balance, autre angle" loading="lazy">
     </div>
+  </section>
 
-        <div class="project_image-container">
-      <a href="Images/SteeringRack2.jpg">
-        <img src="Images/SteeringRack2.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
-        <div class="project_image-container">
-      <a href="Images/SteeringRack3.jpg">
-        <img src="Images/SteeringRack3.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-
-    </div>
-        <div class="project_image-container">
-      <a href="Images/tube_scale.jpg">
-        <img src="Images/tube_scale.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>    
-    
-    <div class="project_image-container">
-      <a href="Images/SteeringRack4.jpg">
-        <img src="Images/SteeringRack4.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
-    <div class="project_image-container">
-      <a href="Images/SteeringRack5.jpg">
-        <img src="Images/SteeringRack5.jpg"
-        alt="Moule d'injection de plastique Lego">
-      </a>
-    </div>
- </div>
-
-
+</main>
 </body>
 </html>

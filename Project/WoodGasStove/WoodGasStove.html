@@ -1,30 +1,50 @@
 <!DOCTYPE html>
-<html lang="fr-CA"> <!--Cette ligne indique Le type de document la langue et la region-->
+<html lang="fr-CA">
 <head>
-  <title>Wood Gas Stove</title>
-  <link rel="stylesheet" href="../../index.css">
-  <link rel="stylesheet" href="../../project_galerie.css"> <!-- Lien vers le fichier CSS pour la galerie de projets -->
-  <link rel="stylesheet" href="../../project.css"> <!-- Lien vers le fichier CSS pour les projets -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wood gas stove démontable | Xavier Morneau</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../data/projets.js" defer></script>
+  <script src="../../assets/js/site.js" defer></script>
 </head>
 
-<body>
-<div id="nav-container"></div> <script src="../../load-nav_project.js"></script>
+<body data-page="projet" data-projet="wood-gas-stove">
+<main class="conteneur">
 
-<h1>Wood Gas Stove</h1>
+  <!-- Titre, résumé et cartouche : générés à partir de data/projets.js -->
+  <div data-entete-projet></div>
 
-<div>
-    <a href="Flame.gif"><img style="float:right;" src="Flame.gif" alt="Flamme du Wood Gas Stove"></a>
- <h3>Voici mon projet d'expo science de secondaire 4.</h3>
- <p>
-    <br> Il s'agit d'un poêle à gazéification de bois démontable pour faciliter le transport en expédition de plein air.
-    <br> Il est composer de 11 pieces decoupées au laser en 304L. Le poids est pas exactement optimal mais les performances sont au rendez-vous.
-    <br> Se projet est mon premier projet multicomposante fait a l'aide de logiciel de CAO (Solidworks). Toute les pieces sont relier entre elles de sorte que si une changes toutes les autres suivent et s'adapte au changement.
+  <section class="section bloc-media bloc-media--etroit">
+    <div>
+      <h2>Mon projet d'expo-sciences de secondaire 4</h2>
+      <p>
+        Il s'agit d'un poêle à gazéification de bois démontable, conçu pour faciliter le transport en expédition de plein air.
+      </p>
+      <p>
+        Il est composé de 11 pièces découpées au laser en acier inoxydable 304L. Le poids n'est pas exactement optimal,
+        mais les performances sont au rendez-vous.
+      </p>
+      <p>
+        C'est mon premier projet multicomposante réalisé avec un logiciel de CAO (SolidWorks). Toutes les pièces sont liées
+        entre elles : si l'une change, toutes les autres suivent et s'adaptent au changement.
+      </p>
+    </div>
+    <figure class="media">
+      <video src="web/Flame.mp4" poster="web/Flame_poster.jpg" autoplay muted loop playsinline
+             aria-label="Flamme produite par le brûleur"></video>
+      <figcaption>La flamme de gazéification en fonctionnement</figcaption>
+    </figure>
+  </section>
 
-</p>
-</div>
+  <section class="section">
+    <h2>Le brûleur</h2>
+    <div class="galerie galerie--large">
+      <img src="Interne.jpg" alt="Vue intérieure du brûleur" loading="lazy">
+      <img src="Externe.jpg" alt="Brûleur en acier inoxydable assemblé" loading="lazy">
+    </div>
+  </section>
 
-
-
-
+</main>
 </body>
-</html> 
+</html>

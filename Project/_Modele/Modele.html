@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<!--
+  MODÈLE DE PAGE DE PROJET
+  ========================
+  1. Copie le dossier Project/_Modele et renomme-le (ex. Project/MonProjet).
+     Renomme aussi ce fichier (ex. MonProjet.html).
+  2. Mets tes images dans le dossier, idéalement réduites à ~1600 px dans un sous-dossier web/.
+  3. Ajoute une entrée dans data/projets.js (copie un bloc existant).
+  4. Ci-dessous, remplace "id-du-projet" par l'id choisi dans data/projets.js.
+  5. Garde les blocs utiles, supprime les autres.
+
+  Le titre, le résumé, le cartouche (année, contexte, domaines), le menu,
+  le pied de page et les liens « projet précédent / suivant » sont ajoutés
+  automatiquement : tu n'as rien à écrire pour eux.
+-->
+<html lang="fr-CA">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Titre du projet | Xavier Morneau</title>
+  <link rel="stylesheet" href="../../assets/css/style.css">
+  <script src="../../data/projets.js" defer></script>
+  <script src="../../assets/js/site.js" defer></script>
+</head>
+
+<body data-page="projet" data-projet="id-du-projet">
+<main class="conteneur">
+
+  <!-- Ne pas toucher : le titre, le résumé et le cartouche s'affichent ici -->
+  <div data-entete-projet></div>
+
+
+  <!-- BLOC TEXTE : un titre et des paragraphes -->
+  <section class="section">
+    <h2>Le projet</h2>
+    <p>Contexte et objectif du projet.</p>
+    <p>Ce que tu as conçu, les contraintes, les choix techniques.</p>
+  </section>
+
+
+  <!-- BLOC PHOTOS : chaque image s'agrandit au clic.
+       Ajoute autant de <img> que tu veux. Le texte alt décrit l'image. -->
+  <section class="section">
+    <h2>Fabrication</h2>
+    <div class="galerie">
+      <img src="web/photo1.jpg" alt="Description de la photo 1" loading="lazy">
+      <img src="web/photo2.jpg" alt="Description de la photo 2" loading="lazy">
+      <img src="web/photo3.jpg" alt="Description de la photo 3" loading="lazy">
+    </div>
+  </section>
+
+
+  <!-- BLOC MISES EN PLAN : fond blanc, dessin entier visible, avec légendes.
+       galerie--large = 2 images par ligne au lieu de 3-4. -->
+  <section class="section">
+    <h2>Mises en plan</h2>
+    <div class="galerie galerie--plans galerie--large">
+      <figure>
+        <img src="plan1.png" alt="Mise en plan de la pièce A" loading="lazy">
+        <figcaption>Pièce A</figcaption>
+      </figure>
+      <figure>
+        <img src="plan2.png" alt="Mise en plan de la pièce B" loading="lazy">
+        <figcaption>Pièce B</figcaption>
+      </figure>
+    </div>
+  </section>
+
+
+  <!-- BLOC TEXTE + VIDÉO YOUTUBE côte à côte.
+       Remplace CODE_VIDEO par la fin de l'adresse YouTube (après watch?v=). -->
+  <section class="section bloc-media">
+    <div>
+      <h2>Essais</h2>
+      <p>Explication de ce qu'on voit dans la vidéo.</p>
+    </div>
+    <div class="video">
+      <iframe src="https://www.youtube.com/embed/CODE_VIDEO" title="Description de la vidéo"
+              loading="lazy" allowfullscreen></iframe>
+    </div>
+  </section>
+
+
+  <!-- BLOC TEXTE + VIDÉO LOCALE (fichier .mp4 dans le dossier du projet).
+       bloc-media--etroit = le média prend moins de place que le texte. -->
+  <section class="section bloc-media bloc-media--etroit">
+    <div>
+      <h2>Résultat</h2>
+      <p>Texte à gauche.</p>
+    </div>
+    <figure class="media">
+      <video src="web/video.mp4" controls muted playsinline></video>
+      <figcaption>Légende de la vidéo</figcaption>
+    </figure>
+  </section>
+
+
+  <!-- ENCADRÉ : pour une astuce, une leçon apprise ou une remarque -->
+  <div class="note">
+    <p>Une remarque ou une leçon apprise pendant le projet.</p>
+  </div>
+
+</main>
+</body>
+</html>

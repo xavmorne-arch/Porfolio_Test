@@ -1,34 +1,67 @@
 <!DOCTYPE html>
-<html lang="fr-CA"> <!--Cette ligne indique Le type de document la langue et la region-->
+<html lang="fr-CA">
 <head>
-  <title>À propos</title>
-  <link rel="stylesheet" href="index.css"> <!-- Lien vers le fichier CSS principal -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>À propos | Xavier Morneau</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="data/projets.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
 </head>
 
-<body>
+<body data-page="apropos">
+<main class="conteneur">
 
-<div id="nav-container"></div><script src="load-nav.js"></script>
+  <header class="page-intro">
+    <h1>À propos</h1>
+  </header>
 
-<h1>À propos de moi "AI"</h1>
-<p style="text-decoration: line-through;">
-Étudiant en génie mécanique (régime coop), je m’intéresse particulièrement à la conception de systèmes mécaniques fonctionnels, du développement du concept jusqu’au prototypage et à la validation expérimentale. Mon parcours combine une solide formation en conception mécanique, une forte exposition à la fabrication réelle et une implication soutenue dans des projets académiques et parascolaires.
-J’ai travaillé sur des projets variés allant du développement d’équipements expérimentaux en milieu de recherche à la conception de systèmes mécaniques complexes soumis à des contraintes réelles de fabrication, de précision et de performance. J’accorde une importance particulière à la compréhension du comportement mécanique des systèmes, à la simulation dynamique et à la conception orientée manufacturabilité.
-À travers des projets tels que la Formule SAE, un projet majeur de conception en instrumentation mécanique et plusieurs réalisations personnelles, j’ai développé une approche pragmatique de l’ingénierie, axée sur l’itération, les essais et l’amélioration continue. Je cherche à concevoir des solutions simples, robustes et justifiées techniquement, en gardant toujours en tête les contraintes du terrain.</p>
-<hr>
+  <!-- Brouillon : retire la classe "barre" et la note quand tes propres textes seront prêts -->
+  <div class="brouillon">
+    <p class="brouillon__note">Brouillon : les deux textes ci-dessous ont été générés par IA et seront réécrits.</p>
 
-<h2> Parcours "AI"</h2>
-<p style="text-decoration: line-through;">Mon parcours scolaire débute par une technique en génie mécanique, profil fabrication, qui m’a permis d’acquérir une compréhension concrète des procédés manufacturiers, de l’usinage de précision et des contraintes réelles de production. Cette formation m’a donné une base solide en fabrication mécanique et a façonné une approche pragmatique de la conception, orientée vers la faisabilité et la qualité dimensionnelle.
-<br>
-J’ai travaillé comme machiniste en milieu industriel, où j’ai développé une aisance en atelier, tant sur machines conventionnelles que sur des équipements de plus grande capacité. Cette expérience m’a permis de renforcer ma rigueur, mon autonomie et ma capacité à traduire des dessins techniques en pièces fonctionnelles, tout en respectant des tolérances serrées et des exigences de précision.
-<br>
-Je poursuis actuellement un baccalauréat en génie mécanique à l’Université de Sherbrooke, dans le cadre du régime coopératif. Ce cheminement me permet de relier les fondements théoriques à des applications concrètes, notamment à travers des projets de conception, de prototypage et de validation expérimentale. L’ensemble de ce parcours alimente mon intérêt pour le développement de systèmes mécaniques robustes, bien dimensionnés et adaptés aux contraintes du terrain.</p>
+    <h2>Profil</h2>
+    <p class="barre">
+      Étudiant en génie mécanique (régime coop), je m'intéresse particulièrement à la conception de systèmes mécaniques fonctionnels, du développement du concept jusqu'au prototypage et à la validation expérimentale. Mon parcours combine une solide formation en conception mécanique, une forte exposition à la fabrication réelle et une implication soutenue dans des projets académiques et parascolaires.
+    </p>
+    <p class="barre">
+      J'ai travaillé sur des projets variés allant du développement d'équipements expérimentaux en milieu de recherche à la conception de systèmes mécaniques complexes soumis à des contraintes réelles de fabrication, de précision et de performance. J'accorde une importance particulière à la compréhension du comportement mécanique des systèmes, à la simulation dynamique et à la conception orientée manufacturabilité.
+    </p>
+    <p class="barre">
+      À travers des projets tels que la Formule SAE, un projet majeur de conception en instrumentation mécanique et plusieurs réalisations personnelles, j'ai développé une approche pragmatique de l'ingénierie, axée sur l'itération, les essais et l'amélioration continue. Je cherche à concevoir des solutions simples, robustes et justifiées techniquement, en gardant toujours en tête les contraintes du terrain.
+    </p>
 
+    <h2>Parcours</h2>
+    <p class="barre">
+      Mon parcours scolaire débute par une technique en génie mécanique, profil fabrication, qui m'a permis d'acquérir une compréhension concrète des procédés manufacturiers, de l'usinage de précision et des contraintes réelles de production. Cette formation m'a donné une base solide en fabrication mécanique et a façonné une approche pragmatique de la conception, orientée vers la faisabilité et la qualité dimensionnelle.
+    </p>
+    <p class="barre">
+      J'ai travaillé comme machiniste en milieu industriel, où j'ai développé une aisance en atelier, tant sur machines conventionnelles que sur des équipements de plus grande capacité. Cette expérience m'a permis de renforcer ma rigueur, mon autonomie et ma capacité à traduire des dessins techniques en pièces fonctionnelles, tout en respectant des tolérances serrées et des exigences de précision.
+    </p>
+    <p class="barre">
+      Je poursuis actuellement un baccalauréat en génie mécanique à l'Université de Sherbrooke, dans le cadre du régime coopératif. Ce cheminement me permet de relier les fondements théoriques à des applications concrètes, notamment à travers des projets de conception, de prototypage et de validation expérimentale. L'ensemble de ce parcours alimente mon intérêt pour le développement de systèmes mécaniques robustes, bien dimensionnés et adaptés aux contraintes du terrain.
+    </p>
+  </div>
 
-<h2> Curiculum vitea</h2>
-<p>Vous pouvez consulter mon curiculum vitea en cliquant sur l'image ci-dessous :</p>
+  <section class="section">
+    <h2>Curriculum vitæ</h2>
+    <div class="cv">
+      <a data-lien-cv href="#">
+        <img src="images/Test/FalloutThumbUp.webp" alt="Pouce levé : cliquer pour télécharger le CV" loading="lazy">
+      </a>
+      <div>
+        <p>Vous pouvez télécharger mon curriculum vitæ en cliquant sur l'image ou sur le bouton.</p>
+        <a class="bouton" data-lien-cv href="#">Télécharger mon CV (PDF)</a>
+      </div>
+    </div>
+  </section>
 
-<a href="Document/Cv_XavierMorneau_20260115_revue PB.pdf" download="Cv_XavierMorneau">
-<img style="width:100%;" src="images/Test/FalloutThumbUp.webp">
-</a>
-    
+  <section class="section">
+    <h2>Contact</h2>
+    <p>Pour me joindre, écrivez-moi à <a data-courriel="universitaire" href="#">adresse universitaire</a>
+       ou consultez la page <a href="contact.html">Contact</a>.</p>
+  </section>
+
+</main>
 </body>
+</html>

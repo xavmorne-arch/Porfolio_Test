@@ -1,21 +1,38 @@
 <!DOCTYPE html>
-<html lang="fr-CA"> <!--Cette ligne indique Le type de document la langue et la region-->
+<html lang="fr-CA">
 <head>
-  <title>Contact</title>
-  <link rel="stylesheet" href="index.css"> <!-- Lien vers le fichier CSS principal -->
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | Xavier Morneau</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="data/projets.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
 </head>
 
-<body>
+<body data-page="contact">
+<main class="conteneur">
 
-<div id="nav-container"></div><script src="load-nav.js"></script>
+  <header class="page-intro">
+    <h1>Contact</h1>
+    <p>
+      Je suis ouvert aux occasions de stage, de collaboration en recherche ou de projets en conception mécanique et en développement de produits.
+      N'hésitez pas à me contacter pour discuter d'un projet, d'une collaboration ou pour toute question sur mon parcours.
+    </p>
+    <div class="actions">
+      <a class="bouton" data-courriel href="#">Écrire un courriel</a>
+      <a class="bouton bouton--secondaire" data-lien-cv href="#">Télécharger mon CV</a>
+    </div>
 
-<h1>Contact</h1>
-<p style="text-align: justify;">Je suis ouvert aux opportunités de stage, de collaboration en recherche ou de projets en conception mécanique et développement de produits.
-N’hésitez pas à me contacter pour discuter d’un projet, d’une collaboration ou pour toute question liée à mon parcours.</p>
+    <!-- Les adresses viennent de SITE dans assets/js/site.js -->
+    <dl class="coordonnees">
+      <div><dt>Courriel</dt><dd><a data-courriel href="#">courriel</a></dd></div>
+      <div><dt>Courriel universitaire</dt><dd><a data-courriel="universitaire" href="#">courriel universitaire</a></dd></div>
+      <div data-lien="linkedin"><dt>LinkedIn</dt><dd><a href="#">Voir mon profil</a></dd></div>
+      <div data-lien="github"><dt>GitHub</dt><dd><a href="#">Voir mon GitHub</a></dd></div>
+      <div><dt>Localisation</dt><dd>Sherbrooke, Québec, Canada</dd></div>
+    </dl>
+  </header>
 
-<h3> Localisation</h3>
-<p>Sherbrooke, Québec, Canada</p>
-
-<h3>Courriel</h3>
-<p><a  href="mailto:Xavmorne@gmail.com">Xavmorne@gmail.com</a></p>
-
+</main>
+</body>
+</html>
